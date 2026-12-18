@@ -1,0 +1,16 @@
+# Binaires
+*.exe
+*.o
+*.d
+*.swp
+
+# Dossiers de profiling et temporaires
+maqao*/
+compute delta ofast/
+gcc/
+icpx/
+amelioration_main/
+
+# Logs et fichiers temporaires OS
+.DS_Store
+Thumbs.db
